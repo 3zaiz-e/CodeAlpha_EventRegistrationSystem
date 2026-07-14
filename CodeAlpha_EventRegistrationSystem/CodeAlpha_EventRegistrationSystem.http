@@ -1,0 +1,6 @@
+@CodeAlpha_EventRegistrationSystem_HostAddress = http://localhost:5185
+
+GET {{CodeAlpha_EventRegistrationSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
